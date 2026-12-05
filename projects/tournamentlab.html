@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TournamentLab | Peace Onma Oigoga</title>
+  <meta name="description" content="An esports league manager. I built team registration, fair round-robin fixture generation and validated save and load.">
+  <meta property="og:title" content="TournamentLab | Peace Onma Oigoga">
+  <meta property="og:description" content="An esports league manager. I built team registration, fair round-robin fixture generation and validated save and load.">
+  <meta property="og:image" content="https://onma77.github.io/assets/peace.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>
+    // Set the theme before the page paints, so dark mode never flashes white.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="../" class="logo">peace<span>.</span>oigoga</a>
+      <ul class="nav-links">
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#skills">Skills</a></li>
+        <li><a href="../index.html#projects">Projects</a></li>
+        <li><a href="../index.html#experience">Experience</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" aria-label="Switch light or dark mode"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+        <button class="icon-btn menu-toggle" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-hero g-tourn">
+      <div class="container">
+        <a href="../index.html#projects" class="back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> All projects</a>
+        <div class="reveal">
+          <span class="eyebrow"><span class="dot"></span>Team · Engineer A</span>
+          <h1>TournamentLab</h1>
+          <p class="lead">An esports league manager where fairness comes first: a bad score can never corrupt the table, no pair of teams meets twice, and ties are always ranked the same way. I built the teams, the fixtures and the storage.</p>
+          <div class="case-banner"></div>
+        </div>
+        <div class="case-meta reveal">
+          <div class="card"><small>My role</small><b>Engineer A</b></div>
+          <div class="card"><small>Team</small><b>2 engineers</b></div>
+          <div class="card"><small>Type</small><b>Python CLI</b></div>
+          <div class="card"><small>Year</small><b>2026</b></div>
+        </div>
+      </div>
+    </section>
+    <section class="case-body">
+      <div class="container case-grid">
+        <article class="case-content reveal">
+
+<h2>The problem</h2>
+<p>When a league is run by hand, one typo can give a team the wrong points or schedule the same match twice. TournamentLab runs a league from registration to champion with the rules enforced in code.</p>
+
+<h2>What I built</h2>
+<ul>
+  <li><strong>Team registration:</strong> names are trimmed and must be 2 to 30 characters, and they're unique ignoring case, so "Red Comets" and " red comets " count as the same team. Each team gets a stable ID: <code>TM001</code>, <code>TM002</code> and so on.</li>
+  <li><strong>Fixture generation:</strong> a single round-robin where every pair of teams meets exactly once, with no team playing itself and no reversed duplicates. N teams always give N × (N − 1) / 2 fixtures, so 4 teams give 6 and 8 teams give 28.</li>
+  <li><strong>Deterministic schedule:</strong> fixture IDs (<code>M001</code>…) and home and away order are the same every time for the same teams, which makes the schedule easy to test.</li>
+  <li><strong>Save and load:</strong> the season is saved to a JSON file. When it's loaded back, every team and fixture is validated, so a damaged or hand-edited file can't corrupt the league.</li>
+</ul>
+
+<h2>Design and documentation</h2>
+<ul>
+  <li><strong>Data contract:</strong> before writing code, my partner and I agreed on the exact data shapes passed between our modules, so our parts fitted together first time.</li>
+  <li><strong>Design decisions:</strong> I documented why the rules work the way they do.</li>
+  <li><strong>AI learning log:</strong> a record of how I used AI tools during the build.</li>
+</ul>
+
+<h2>Testing</h2>
+<p>The project has <strong>64 automated tests</strong>, and all of them pass. They cover team validation, fixture generation, storage, results, standings and a full end-to-end season, including a test that a saved and reloaded league keeps its standings.</p>
+<pre><code>$ python -m unittest
+................................................................
+Ran 64 tests
+
+OK</code></pre>
+
+          <div class="case-nav"><a href="campusflow.html"><small>← Previous project</small>CampusFlow</a></div>
+        </article>
+        <aside class="side reveal">
+          <div class="card">
+            <h3>Tech stack</h3>
+            <div class="chips"><span class="chip">Python</span><span class="chip">unittest</span><span class="chip">JSON</span><span class="chip">CLI</span></div>
+          </div>
+          <div class="card side-links">
+            <a href="https://github.com/onma77/Tournament-lab" class="btn btn-ghost" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.9 10.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg> View code on GitHub</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; <span class="year">2026</span> Peace Onma Oigoga</span>
+      <span>Built with HTML, CSS and JavaScript &middot; Hosted on GitHub Pages</span>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>

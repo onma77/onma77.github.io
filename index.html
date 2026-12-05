@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peace Onma Oigoga | AI-Native Backend Engineer</title>
+  <meta name="description" content="Peace Onma Oigoga is an AI-native backend engineer building with Go and Python. Co-founder of PaddyCredit.">
+  <meta property="og:title" content="Peace Onma Oigoga | AI-Native Backend Engineer">
+  <meta property="og:description" content="Peace Onma Oigoga is an AI-native backend engineer building with Go and Python. Co-founder of PaddyCredit.">
+  <meta property="og:image" content="https://onma77.github.io/assets/peace.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Set the theme before the page paints, so dark mode never flashes white.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="./" class="logo">peace<span>.</span>oigoga</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" aria-label="Switch light or dark mode"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+        <button class="icon-btn menu-toggle" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <span class="eyebrow"><span class="dot"></span>Open to backend roles and internships</span>
+          <h1>Hi, I'm <span class="accent">Peace Onma Oigoga</span></h1>
+          <p class="role">AI-Native Backend Engineer</p>
+          <p class="intro">I build reliable backend systems in Go and Python: REST APIs, authentication, business logic and tested command-line tools. I co-founded PaddyCredit, a live lending platform, where I built the loan engine.</p>
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">View projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="assets/Peace_Oigoga_CV.pdf" class="btn btn-ghost" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M12 18v-6M9 15l3 3 3-3"/></svg> Download CV</a>
+            <a href="#contact" class="btn btn-ghost">Contact me</a>
+          </div>
+          <div class="hero-meta">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg> Benue, Nigeria</span>
+            <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.9 10.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg> onma77</span>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="photo-frame">
+            <img src="assets/peace.jpg" alt="Portrait of Peace Onma Oigoga" width="640" height="640">
+          </div>
+          <div class="code-card" aria-hidden="true">
+            <div class="code-dots"><i></i><i></i><i></i></div>
+<span class="k">type</span> <span class="t">Engineer</span> <span class="k">struct</span> {<br>
+&nbsp;&nbsp;Name&nbsp;&nbsp;<span class="t">string</span> <span class="c">// "Peace Onma Oigoga"</span><br>
+&nbsp;&nbsp;Focus <span class="t">string</span> <span class="c">// "Backend + AI"</span><br>
+&nbsp;&nbsp;Stack []<span class="t">string</span><br>
+}<br>
+<span class="c">// Go · Python · Django · PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-label">// about</p>
+          <h2>From Go fundamentals to a live fintech product</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>I'm <strong>Peace Onma Oigoga</strong>, a backend engineer who builds with <strong>Go and Python</strong> and uses AI as an everyday part of how I design, debug and document software.</p>
+            <p>I grew through the <strong>Learn2Earn developer fellowship</strong>. I started with Go fundamentals, writing text processors, ASCII art generators and small web servers, and moved on to production systems. I co-founded <strong>PaddyCredit</strong>, a live micro-lending platform for Learn2Earn fellows, where I built the loan engine that handles applications, interest, penalties and limit growth. On my own, I built <strong>ONMA Cycle</strong>, a Go REST API for period tracking with JWT authentication and cycle prediction.</p>
+            <p>I care about clear architecture, tested code, and documentation a teammate can pick up and run with. I've also led a 10-person squad at the CodeCrafters hackathon, reviewing and merging my teammates' work.</p>
+          </div>
+          <div class="stats reveal">
+            <div class="card stat"><b>4</b><span>production and team projects</span></div>
+            <div class="card stat"><b>2</b><span>backend languages: Go and Python</span></div>
+            <div class="card stat"><b>10</b><span>engineers led at a hackathon</span></div>
+            <div class="card stat"><b>1</b><span>live fintech platform co-founded</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-label">// skills</p>
+          <h2>Tools I build with</h2>
+          <p>Every skill here is backed by code in my projects on GitHub.</p>
+        </div>
+        <div class="skills-grid">
+        <div class="card skill-group reveal">
+          <h3><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg></span>Languages</h3>
+          <div class="chips"><span class="chip">Go</span><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">HTML</span><span class="chip">CSS</span></div>
+        </div>
+        <div class="card skill-group reveal">
+          <h3><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></svg></span>Backend</h3>
+          <div class="chips"><span class="chip">REST APIs</span><span class="chip">Django</span><span class="chip">Go net/http</span><span class="chip">html/template</span><span class="chip">JWT auth</span><span class="chip">bcrypt hashing</span><span class="chip">Middleware</span><span class="chip">Layered architecture</span></div>
+        </div>
+        <div class="card skill-group reveal">
+          <h3><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span>Data</h3>
+          <div class="chips"><span class="chip">PostgreSQL</span><span class="chip">JSON persistence</span><span class="chip">Data validation</span><span class="chip">Data contracts</span></div>
+        </div>
+        <div class="card skill-group reveal">
+          <h3><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>Testing</h3>
+          <div class="chips"><span class="chip">Go testing</span><span class="chip">Python unittest</span><span class="chip">Unit tests</span><span class="chip">Integration tests</span></div>
+        </div>
+        <div class="card skill-group reveal">
+          <h3><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></span>AI-native workflow</h3>
+          <div class="chips"><span class="chip">AI-assisted development</span><span class="chip">Prompt engineering</span><span class="chip">AI learning logs</span><span class="chip">Google AI Essentials</span></div>
+        </div>
+        <div class="card skill-group reveal">
+          <h3><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="7" r="2"/><path d="M6 7v10M18 9a6 6 0 0 1-6 6H6"/></svg></span>Tools & delivery</h3>
+          <div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Pull requests</span><span class="chip">Code review</span><span class="chip">GitHub Pages</span><span class="chip">CLI apps</span></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-label">// projects</p>
+          <h2>Selected work</h2>
+          <p>One live product, one solo API and two team projects. Each case study shows exactly which part I built.</p>
+        </div>
+        <div class="projects-grid">
+        <article class="card project-card reveal">
+          <div class="project-banner g-paddy">
+            <span class="glyph">₦</span>
+            <span class="badge">Co-founder · Team of 4</span>
+          </div>
+          <div class="project-body">
+            <h3>PaddyCredit</h3>
+            <p>A live micro-lending platform for Learn2Earn fellows. I built the loan engine: applications, interest, penalties and limit growth.</p>
+            <div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">PostgreSQL</span><span class="chip">Render</span></div>
+            <div class="project-links"><a href="projects/paddycredit.html">Case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="https://paddycredit.onrender.com" target="_blank" rel="noopener">Live site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a><span class="muted-note">Code is private</span></div>
+          </div>
+        </article>
+        <article class="card project-card reveal">
+          <div class="project-banner g-onma">
+            <span class="glyph">{ }</span>
+            <span class="badge">Solo project</span>
+          </div>
+          <div class="project-body">
+            <h3>ONMA Cycle</h3>
+            <p>A Go REST API for period tracking, with JWT login, cycle and next-period prediction, ovulation estimates and symptom logging.</p>
+            <div class="chips"><span class="chip">Go</span><span class="chip">net/http</span><span class="chip">JWT</span><span class="chip">bcrypt</span><span class="chip">REST API</span></div>
+            <div class="project-links"><a href="projects/onma-cycle.html">Case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="https://github.com/onma77/period-tracker-app" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.9 10.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg></a></div>
+          </div>
+        </article>
+        <article class="card project-card reveal">
+          <div class="project-banner g-campus">
+            <span class="glyph">T01</span>
+            <span class="badge">Team · Engineer B</span>
+          </div>
+          <div class="project-body">
+            <h3>CampusFlow</h3>
+            <p>A command-line helpdesk for campus support requests. I built ticket assignment, the status workflow, the work queue and reports.</p>
+            <div class="chips"><span class="chip">Python</span><span class="chip">unittest</span><span class="chip">JSON</span><span class="chip">CLI</span></div>
+            <div class="project-links"><a href="projects/campusflow.html">Case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="https://github.com/tayande/campusflow-pd" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.9 10.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg></a></div>
+          </div>
+        </article>
+        <article class="card project-card reveal">
+          <div class="project-banner g-tourn">
+            <span class="glyph">🏆</span>
+            <span class="badge">Team · Engineer A</span>
+          </div>
+          <div class="project-body">
+            <h3>TournamentLab</h3>
+            <p>An esports league manager. I built team registration, fair round-robin fixture generation and validated save and load.</p>
+            <div class="chips"><span class="chip">Python</span><span class="chip">unittest</span><span class="chip">JSON</span><span class="chip">CLI</span></div>
+            <div class="project-links"><a href="projects/tournamentlab.html">Case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="https://github.com/onma77/Tournament-lab" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.9 10.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg></a></div>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-label">// experience</p>
+          <h2>Experience</h2>
+        </div>
+        <div class="timeline">
+          <div class="card tl-item reveal">
+            <div class="tl-top"><h3>Co-founder &amp; Loan Engine Developer</h3><span class="tl-date">2026</span></div>
+            <p class="tl-org">PaddyCredit</p>
+            <ul>
+              <li>Co-founded a live micro-lending platform for Learn2Earn fellows with a team of four.</li>
+              <li>Built the loan engine in Django: loan applications, interest, overdue penalties and borrower limit growth.</li>
+              <li>Delivered through feature branches and reviewed pull requests on a production codebase.</li>
+            </ul>
+          </div>
+          <div class="card tl-item reveal">
+            <div class="tl-top"><h3>Fellow &amp; Intern</h3><span class="tl-date">May 2025 – Present</span></div>
+            <p class="tl-org">Learn2Earn</p>
+            <ul>
+              <li>Build backend systems in Go and Python, from REST APIs with JWT authentication to tested command-line applications.</li>
+              <li>Work in teams with Git, feature branches, pull requests, code reviews and written data contracts.</li>
+              <li>Keep AI learning logs that record how I use AI tools to design, debug and test my code.</li>
+            </ul>
+          </div>
+          <div class="card tl-item reveal">
+            <div class="tl-top"><h3>Squad Lead</h3><span class="tl-date">Apr 2026</span></div>
+            <p class="tl-org">CodeCrafters Hackathon &middot; Learn2Earn</p>
+            <ul>
+              <li>Led a 10-person squad and managed the team repository, reviewing and merging teammates' pull requests.</li>
+              <li>Built the core text-transformation engine in Go: case modifiers, hex and binary conversion, punctuation and article fixes.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-label">// education</p>
+          <h2>Education &amp; certification</h2>
+        </div>
+        <div class="edu-grid">
+          <div class="card edu-card reveal">
+            <span class="edu-tag">Certification · Jan 2026</span>
+            <h3>Google AI Essentials</h3>
+            <p>Coursera. Machine learning fundamentals, prompt engineering, generative AI workflows and AI ethics.</p>
+          </div>
+          <div class="card edu-card reveal">
+            <span class="edu-tag">SSCE · 2015 – 2021</span>
+            <h3>Odium Ocheibi Memorial College</h3>
+            <p>Otukpo, Benue State</p>
+          </div>
+          <div class="card edu-card reveal">
+            <span class="edu-tag">FSLC · 2010 – 2015</span>
+            <h3>St Augustine Primary School</h3>
+            <p>Otukpo, Benue State</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container contact-wrap">
+        <div class="section-head reveal">
+          <p class="section-label">// contact</p>
+          <h2>Let's build something together</h2>
+          <p>I'm open to backend engineering roles, internships and collaborations. The fastest way to reach me is WhatsApp or email.</p>
+        </div>
+        <div class="contact-grid reveal">
+          <a class="card contact-card" href="https://wa.me/2349160652443" target="_blank" rel="noopener"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 0 1 12 2.2a9.8 9.8 0 0 1 0 19.6zM12 .2A11.8 11.8 0 0 0 1.8 17.9L.1 24l6.3-1.6A11.8 11.8 0 1 0 12 .2z"/></svg></span><b>WhatsApp</b><span>+234 916 065 2443</span></a>
+          <a class="card contact-card" href="mailto:peaceoigoga77@gmail.com"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><b>Email</b><span>peaceoigoga77@gmail.com</span></a>
+          <a class="card contact-card" href="https://www.linkedin.com/in/peace-oigoga-9b7ba3364/" target="_blank" rel="noopener"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 20.4h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.1zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.4H3.5V9h3.6v11.4zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></span><b>LinkedIn</b><span>peace-oigoga</span></a>
+          <a class="card contact-card" href="https://github.com/onma77" target="_blank" rel="noopener"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.9 10.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg></span><b>GitHub</b><span>onma77</span></a>
+        </div>
+        <div class="hero-ctas reveal" style="justify-content:center">
+          <a href="https://wa.me/2349160652443" class="btn btn-whatsapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 0 1 12 2.2a9.8 9.8 0 0 1 0 19.6zM12 .2A11.8 11.8 0 0 0 1.8 17.9L.1 24l6.3-1.6A11.8 11.8 0 1 0 12 .2z"/></svg> Chat on WhatsApp</a>
+          <a href="assets/Peace_Oigoga_CV.pdf" class="btn btn-ghost" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M12 18v-6M9 15l3 3 3-3"/></svg> Download CV</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; <span class="year">2026</span> Peace Onma Oigoga</span>
+      <span>Built with HTML, CSS and JavaScript &middot; Hosted on GitHub Pages</span>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
